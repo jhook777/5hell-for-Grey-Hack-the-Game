@@ -124,28 +124,9 @@ Then build to 5hell (or a filename of your choice)
 
 ---------------------------------------------------
 
-### ADVANCED BUILD:
+### NOTE:
 
-<pre>
-For the example here make sure you point to the .src saved as textfile!
-</pre>
-
-You have the option of rebuilding 5hell using the makfit command.
-
-<pre>
-launch 5hell and read: makfit -h
-</pre>
-
-To use, run the following command in 5hell after building 5hell the first time as per above instructions.
-
-<pre>
-Next, run: makfit [path to 5hell.src] 120000
-</pre>
-
-(you can use any value above 100000 but 120k seems to have the most favorable time:size ratio)
-This will build a new binary with a random file name and then rename the file back to 5hell.
-
-File sizes are based on file name so makfit generates random names until the name produces a binary of the desired size.
+File sizes are NO LONGER based on file name so the makfit command has been removed!
 
 Once 5hell is built you do not need the build files anymore unless you plan on rebuilding.
 
