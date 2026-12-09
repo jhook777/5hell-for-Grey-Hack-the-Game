@@ -386,7 +386,7 @@ you may use piping, easy clip, and even calls for do to execute further scripts
 you may use text blocks for complex commands in place of files or the editor if you wish
 
 <pre>
-|> do 3 " rnip 1 | dig |  | cob get metx | meta -i | db -m | zap " | poke test.txt " 
+|> do 3 " rnip 1 | dig || cob get metx | meta -i | db -m | zap | poke test.txt " 
 </pre>
 
 this is a bunch of text going into a file 
